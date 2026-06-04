@@ -18,15 +18,11 @@
             font-family: 'Poppins', sans-serif;
         }
 
-
         /* animation */
-
         .fade-up {
-
             opacity: 0;
             transform: translateY(40px);
             animation: fadeUp 1s ease forwards;
-
         }
 
         .delay-1 {
@@ -46,33 +42,70 @@
         }
 
         @keyframes fadeUp {
-
             to {
-
                 opacity: 1;
                 transform: translateY(0);
-
             }
-
         }
 
         @keyframes grow {
-
             from {
                 width: 0;
             }
+        }
 
+        /* About section */
+        .section-label {
+            font-size: 11px;
+            font-weight: 500;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: #9ca3af;
+            margin-bottom: 1rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .section-label::before {
+            content: '';
+            display: inline-block;
+            width: 24px;
+            height: 1.5px;
+            background: #F59E0B;
+        }
+
+        .tag-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 1.5rem;
+        }
+
+        .tag {
+            font-size: 12px;
+            font-weight: 500;
+            padding: 5px 14px;
+            border-radius: 100px;
+            border: 1px solid #e5e7eb;
+            color: #6b7280;
+            background: #f9fafb;
+            transition: all 0.2s ease;
+        }
+
+        .tag:hover {
+            border-color: #F59E0B;
+            color: #F59E0B;
+            background: #fffbeb;
         }
     </style>
 
 </head>
+
 <!-- MODAL -->
 <div id="modal" class="fixed inset-0 bg-black bg-opacity-95 hidden items-center justify-center z-50">
-
     <span onclick="closeModal()" class="absolute top-6 right-10 text-white text-5xl cursor-pointer">&times;</span>
-
     <img id="modalImg" class="max-w-[90%] max-h-[90%] rounded-lg">
-
 </div>
 
 <body class="bg-[#f9fafc] overflow-x-hidden">
@@ -86,543 +119,150 @@
 
                 <!-- logo -->
                 <div class="flex items-center gap-2">
-
                     <div class="flex">
                         <div class="w-4 h-4 bg-blue-500 rounded-full"></div>
                         <div class="w-4 h-4 bg-yellow-400 rounded-full -ml-1"></div>
                     </div>
-
-                    <span class="font-semibold text-gray-700 text-lg">
-                        Agung Reza
-                    </span>
-
+                    <span class="font-semibold text-gray-700 text-lg">Agung Reza</span>
                 </div>
-
-
 
                 <!-- desktop menu -->
                 <nav class="hidden lg:flex items-center gap-10 text-gray-500 font-medium">
-
-                    <a href="#home" class="hover:text-yellow-400">Home</a>
-
                     <a href="#about" class="hover:text-yellow-400">About Me</a>
-
-                    <a href="#gallery" class="hover:text-yellow-400">Photo</a>
-
-                    <a href="#video" class="hover:text-yellow-400">Video</a>
-
-                    <a href="#contact" class="bg-yellow-400 hover:bg-yellow-500 text-white px-6 py-2 rounded-full">
-
-                        Contact
-
-                    </a>
-
+                    <a href="#portfolio" class="hover:text-yellow-400">Portfolio</a>
+                    <a href="#contact"
+                        class="bg-yellow-400 hover:bg-yellow-500 text-white px-6 py-2 rounded-full">Contact</a>
                 </nav>
 
-
                 <!-- MOBILE BUTTON -->
-                <button id="menuBtn" class="lg:hidden text-3xl">
-
-                    ☰
-
-                </button>
+                <button id="menuBtn" class="lg:hidden text-3xl">☰</button>
 
             </div>
 
         </div>
-
-
 
         <!-- MOBILE MENU -->
         <div id="mobileMenu" class="hidden absolute top-full left-0 w-full bg-white shadow-lg">
-
             <div class="flex flex-col p-6 gap-4 text-gray-600 font-medium">
-
-                <a href="#home" class="mobile-link">Home</a>
-
-                <a href="#about" class="mobile-link">About Me</a>
-
-                <a href="#gallery" class="mobile-link">Photo</a>
-
-                <a href="#video" class="mobile-link">Video</a>
-
+                <a href="#about" class="hover:text-yellow-400">About Me</a>
+                <a href="#portfolio" class="hover:text-yellow-400">Portfolio</a>
                 <a href="#contact" class="mobile-link">Contact</a>
-
             </div>
-
         </div>
-
 
     </header>
 
     <!-- HERO -->
-
     <section id="home" class="max-w-7xl mx-auto px-6 lg:px-8 pt-10 pb-20">
 
         <div class="grid lg:grid-cols-2 gap-10 items-center">
 
-
-
             <!-- TEXT -->
             <div class="text-center lg:text-left">
 
+                <p class="text-gray-500 text-lg fade-up">Hi I am</p>
 
-
-                <p class="text-gray-500 text-lg fade-up">
-
-                    Hi I am
-
-                </p>
-
-
-
-                <p class="text-blue-500 font-semibold text-lg fade-up delay-1">
-
-                    Agung Reza
-
-                </p>
-
-
+                <p class="text-blue-500 font-semibold text-lg fade-up delay-1">Agung Reza</p>
 
                 <h1 class="text-4xl sm:text-5xl lg:text-7xl font-bold leading-tight fade-up delay-2">
-
-                    <span class="text-yellow-400">
-
-                        Photo &
-
-                    </span>
-
+                    <span class="text-yellow-400">Fullstack</span>
                     <br>
-
-                    <span class="text-yellow-400">
-
-                        Videographer
-
-                    </span>
-
+                    <span class="text-yellow-400">Web Developer</span>
                 </h1>
-
-
-
-                <!-- button -->
-
-                <div class="mt-8 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start fade-up delay-4">
-
-                    <button
-                        class="bg-yellow-400 hover:bg-yellow-500 text-white px-8 py-3 rounded-full shadow transition hover:scale-105">
-
-                        Hire Me
-
-                    </button>
-
-
-
-                    <button
-                        class="border border-gray-300 px-8 py-3 rounded-full hover:bg-gray-100 transition hover:scale-105">
-
-                        Download CV
-
-                    </button>
-
-                </div>
-
-
 
                 <!-- SOCIAL -->
                 <div class="flex justify-center lg:justify-start mt-10 fade-up delay-4">
-
                     <div class="flex gap-4">
 
                         <!-- Instagram -->
-                        <a href="https://www.instagram.com/agungporto_/" target="_blank" class="
-
-w-11 h-11
-flex items-center justify-center
-
-rounded-full
-
-bg-gray-100
-hover:bg-pink-100
-
-text-gray-600
-hover:text-pink-500
-
-transition
-duration-300
-
-hover:scale-110
-
-">
-
+                        <a href="https://www.instagram.com/agungporto_/" target="_blank"
+                            class="w-11 h-11 flex items-center justify-center rounded-full bg-gray-100 hover:bg-pink-100 text-gray-600 hover:text-pink-500 transition duration-300 hover:scale-110">
                             <i data-feather="instagram" class="w-5 h-5"></i>
-
                         </a>
-
-
 
                         <!-- Github -->
-                        <a href="https://github.com/AgungReza" target="_blank" class="
-
-w-11 h-11
-flex items-center justify-center
-
-rounded-full
-
-bg-gray-100
-hover:bg-gray-800
-
-text-gray-600
-hover:text-white
-
-transition
-duration-300
-
-hover:scale-110
-
-">
-
+                        <a href="https://github.com/AgungReza" target="_blank"
+                            class="w-11 h-11 flex items-center justify-center rounded-full bg-gray-100 hover:bg-gray-800 text-gray-600 hover:text-white transition duration-300 hover:scale-110">
                             <i data-feather="github" class="w-5 h-5"></i>
-
                         </a>
 
-
-
                         <!-- Website -->
-                        <a href="#" target="_blank" class="
-
-w-11 h-11
-flex items-center justify-center
-
-rounded-full
-
-bg-gray-100
-hover:bg-blue-100
-
-text-gray-600
-hover:text-blue-500
-
-transition
-duration-300
-
-hover:scale-110
-
-">
-
+                        <a href="#" target="_blank"
+                            class="w-11 h-11 flex items-center justify-center rounded-full bg-gray-100 hover:bg-blue-100 text-gray-600 hover:text-blue-500 transition duration-300 hover:scale-110">
                             <i data-feather="globe" class="w-5 h-5"></i>
-
                         </a>
 
                     </div>
-
                 </div>
-
 
             </div>
 
             <!-- IMAGE -->
             <div class="flex justify-center fade-up delay-3">
-
                 <picture>
                     <source srcset="photo.webp" type="image/webp">
                     <img src="photo.webp" alt="Agung Reza" class="w-full max-w-sm rounded-2xl object-cover" />
                 </picture>
-
             </div>
 
         </div>
 
     </section>
 
-    <!-- ABOUT & EXPERIENCE -->
-    <section id="about" class="max-w-7xl mx-auto px-6 lg:px-8 py-20">
+    <section id="about" class="max-w-7xl mx-auto px-6 lg:px-8 py-24">
 
-        <div class="grid lg:grid-cols-2 gap-16">
+        <div class="max-w-4xl mx-auto text-center fade-up">
 
+            <p class="section-label justify-center">Who I am</p>
 
-            <!-- LEFT : ABOUT -->
-            <div class="fade-up">
+            <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-8">
+                About <span class="text-yellow-400">Me.</span>
+            </h2>
 
-                <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-6">
-                    About Me
-                </h2>
+            <p class="text-gray-500 leading-relaxed text-lg mb-6">
+                Saya merupakan seorang Web Developer yang berfokus pada pengembangan
+                website dan sistem berbasis web yang efisien, responsif, dan mudah digunakan.
+            </p>
 
-                <p class="text-gray-400 leading-relaxed">
+            <p class="text-gray-500 leading-relaxed text-lg mb-6">
+                Memiliki pengalaman menggunakan PHP (CodeIgniter 4 & Laravel),
+                React JS, JavaScript, HTML, CSS, REST API, serta MySQL untuk
+                pengelolaan database.
+            </p>
 
-                    Saya adalah Photographer, Videographer, dan Editor dengan pengalaman dalam produksi konten visual
-                    dan dokumentasi event seperti wedding, wisuda, dan berbagai acara lainnya.
+            <p class="text-gray-500 leading-relaxed text-lg mb-10">
+                Saya memiliki ketertarikan dalam membangun solusi digital yang membantu
+                bisnis menjadi lebih terstruktur dan berkembang melalui teknologi.
+            </p>
 
-                    Saya memiliki pengalaman sebagai Content Creator di Jogja Kamera serta founder layanan dokumentasi
-                    Sattvika Memories.
-
-                    Saya terbiasa menangani seluruh proses produksi, mulai dari pengambilan gambar hingga editing akhir
-                    menggunakan software profesional.
-
-                </p>
-
+            <div class="flex flex-wrap justify-center gap-3">
+                <span class="tag">PHP</span>
+                <span class="tag">Laravel</span>
+                <span class="tag">CodeIgniter 4</span>
+                <span class="tag">React JS</span>
+                <span class="tag">REST API</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">Git</span>
             </div>
-
-
-
-            <!-- RIGHT : EXPERIENCE -->
-            <div>
-
-                <h3 class="text-2xl font-semibold text-gray-800 mb-8 fade-up">
-                    Experience
-                </h3>
-
-
-                <!-- Photoshop -->
-                <div class="mb-6 fade-up delay-1">
-
-                    <div class="flex justify-between mb-2">
-
-                        <span class="font-medium text-gray-700">
-                            Adobe Photoshop
-                        </span>
-
-                        <span class="text-gray-400">
-                            70%
-                        </span>
-
-                    </div>
-
-                    <div class="w-full bg-gray-200 rounded-full h-2">
-
-                        <div class="bg-yellow-400 h-2 rounded-full animate-[grow_1.5s_ease] w-[70%]"></div>
-
-                    </div>
-
-                </div>
-
-
-
-                <!-- Premiere -->
-                <div class="mb-6 fade-up delay-2">
-
-                    <div class="flex justify-between mb-2">
-
-                        <span class="font-medium text-gray-700">
-                            Adobe Premiere Pro
-                        </span>
-
-                        <span class="text-gray-400">
-                            80%
-                        </span>
-
-                    </div>
-
-                    <div class="w-full bg-gray-200 rounded-full h-2">
-
-                        <div class="bg-yellow-400 h-2 rounded-full animate-[grow_1.5s_ease] w-[80%]"></div>
-
-                    </div>
-
-                </div>
-
-
-
-                <!-- Davinci -->
-                <div class="mb-6 fade-up delay-3">
-
-                    <div class="flex justify-between mb-2">
-
-                        <span class="font-medium text-gray-700">
-                            DaVinci Resolve
-                        </span>
-
-                        <span class="text-gray-400">
-                            40%
-                        </span>
-
-                    </div>
-
-                    <div class="w-full bg-gray-200 rounded-full h-2">
-
-                        <div class="bg-yellow-400 h-2 rounded-full animate-[grow_1.5s_ease] w-[40%]"></div>
-
-                    </div>
-
-                </div>
-
-
-
-                <!-- Lightroom -->
-                <div class="mb-6 fade-up delay-4">
-
-                    <div class="flex justify-between mb-2">
-
-                        <span class="font-medium text-gray-700">
-                            Adobe Lightroom
-                        </span>
-
-                        <span class="text-gray-400">
-                            80%
-                        </span>
-
-                    </div>
-
-                    <div class="w-full bg-gray-200 rounded-full h-2">
-
-                        <div class="bg-yellow-400 h-2 rounded-full animate-[grow_1.5s_ease] w-[80%]"></div>
-
-                    </div>
-
-                </div>
-
-
-            </div>
-
 
         </div>
 
     </section>
 
-    <!-- GALLERY -->
-    <section id="gallery" class="max-w-7xl mx-auto px-6 lg:px-8 py-24">
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="max-w-7xl mx-auto px-6 lg:px-8 py-24">
 
-        <h2 class="text-4xl lg:text-5xl font-bold text-center mb-16">
-            Gallery
-        </h2>
-
-
-        <!-- OUTBOUND UII -->
-        <div class="mb-20">
-
-            <h3 class="text-2xl font-semibold mb-6">
-                Outbound UII
-            </h3>
-
-            <iframe src="https://drive.google.com/embeddedfolderview?id=11c0tuKHMc2s7pxVlNbbkykflC2jBTLMX#grid"
-                width="100%" height="600" frameborder="0">
-            </iframe>
-
-        </div>
-
-
-
-        <!-- MERCUBUANA -->
-        <div class="mb-20">
-
-            <h3 class="text-2xl font-semibold mb-6">
-                Mercubuana
-            </h3>
-
-            <iframe src="https://drive.google.com/embeddedfolderview?id=1xKJ4p7qGUQlNM6XpOXmrEYI53yvPZmbp#grid"
-                width="100%" height="600" frameborder="0">
-            </iframe>
-
-        </div>
-
-
-
-        <!-- GIT -->
-        <div class="mb-20">
-
-            <h3 class="text-2xl font-semibold mb-6">
-                GIT
-            </h3>
-
-            <iframe src="https://drive.google.com/embeddedfolderview?id=1LPSzsFBzkX0J7Ji8d-mh0fA7Qp3fMps0#grid"
-                width="100%" height="600" frameborder="0">
-            </iframe>
-
-        </div>
-
-
-
-        <!-- WISUDA -->
-        <div class="mb-20">
-
-            <h3 class="text-2xl font-semibold mb-6">
-                Wisuda
-            </h3>
-
-            <iframe src="https://drive.google.com/embeddedfolderview?id=1U9hsJxurTkwWIlrLUA93ybM7dQ3RQXeu#grid"
-                width="100%" height="600" frameborder="0">
-            </iframe>
-
-        </div>
-
-
-    </section>
-
-    <!-- VIDEO PORTFOLIO -->
-    <section id="video" class="max-w-7xl mx-auto px-6 lg:px-8 py-24">
-
-        <!-- TITLE -->
         <div class="text-center mb-16">
-
             <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-4">
-                Video Portfolio
+                My Portfolio
             </h2>
 
             <p class="text-gray-400">
-                Selected videography works
+                Selected projects I've worked on
             </p>
-
         </div>
 
-
-
-        <!-- GRID VIDEO -->
-        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-
-
-            <!-- VIDEO 1 -->
-            <div class="rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition">
-
-                <iframe src="https://drive.google.com/file/d/1z5gd-5I2Rl1xF1RWlPBX8DA_NMx_-Zkt/preview"
-                    class="w-full h-64" allow="autoplay" allowfullscreen>
-                </iframe>
-
-            </div>
-
-
-
-            <!-- VIDEO 2 -->
-            <div class="rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition">
-
-                <iframe src="https://drive.google.com/file/d/16QnYxwOfAN1KAznNwij7B-xcU1OaQ0n-/preview"
-                    class="w-full h-64" allow="autoplay" allowfullscreen>
-                </iframe>
-
-            </div>
-
-
-
-            <!-- VIDEO 3 -->
-            <div class="rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition">
-
-                <iframe src="https://drive.google.com/file/d/1oS53BRA74xZE9cTc2MamVBRbaDOhaExa/preview"
-                    class="w-full h-64" allow="autoplay" allowfullscreen>
-                </iframe>
-
-            </div>
-
-
-
-            <!-- VIDEO 4 -->
-            <div class="rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition">
-
-                <iframe src="https://drive.google.com/file/d/1hfzoKTw_qd3fuhukxKinsfypUBMZg6wS/preview"
-                    class="w-full h-64" allow="autoplay" allowfullscreen>
-                </iframe>
-
-            </div>
-
-
-
-            <!-- VIDEO 5 -->
-            <div class="rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition">
-
-                <iframe src="https://drive.google.com/file/d/1wsmugK8gGZVpK_ikSfTzXuYp35NNfQ0A/preview"
-                    class="w-full h-64" allow="autoplay" allowfullscreen>
-                </iframe>
-
-            </div>
-
-
-
+        <div id="portfolioContainer" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
         </div>
 
     </section>
@@ -631,75 +271,150 @@ hover:scale-110
     <section id="contact" class="max-w-7xl mx-auto px-6 lg:px-8 py-24">
 
         <div class="text-center mb-16">
-
-            <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-4">
-                Contact Me
-            </h2>
-
-            <p class="text-gray-400">
-                Let's work together
-            </p>
-
+            <h2 class="text-4xl lg:text-5xl font-bold text-gray-800 mb-4">Contact Me</h2>
+            <p class="text-gray-400">Let's work together</p>
         </div>
-
-
 
         <div class="flex flex-col items-center gap-6">
 
-
-            <!-- PHONE -->
             <div class="flex items-center gap-3 text-lg text-gray-700">
-
                 <i data-feather="phone"></i>
-
                 0813-5366-6262
-
             </div>
 
-
-
-            <!-- EMAIL -->
             <div class="flex items-center gap-3 text-lg text-gray-700">
-
                 <i data-feather="mail"></i>
-
                 agungreza72@gmail.com
-
             </div>
 
-
-
-            <!-- WHATSAPP BUTTON -->
             <a href="https://wa.me/6281353666262" target="_blank"
                 class="mt-6 bg-green-500 hover:bg-green-600 text-white px-8 py-3 rounded-full shadow-lg transition hover:scale-105">
-
                 Chat WhatsApp
-
             </a>
-
 
         </div>
 
     </section>
 
+    <!-- PROJECT MODAL -->
+    <div id="projectModal" class="fixed inset-0 bg-black/80 hidden z-50 overflow-y-auto">
+
+        <div class="max-w-5xl mx-auto bg-white rounded-3xl mt-10 mb-10 p-6 relative">
+
+            <button onclick="closeProjectModal()" class="absolute right-5 top-5 text-3xl">
+                ×
+            </button>
+
+            <div id="projectContent"></div>
+
+        </div>
+
+    </div>
 
     <script>
-
-
         const menuBtn = document.getElementById('menuBtn')
         const mobileMenu = document.getElementById('mobileMenu')
 
         menuBtn.addEventListener('click', () => {
-
             mobileMenu.classList.toggle('hidden')
-
         })
 
         feather.replace();
 
+        const API_URL =
+            'https://script.google.com/macros/s/AKfycbzGKi0aeQcX1kfYlKkc3Uhy5uaXVd8CniOTaq_fCKesCBdLeihbAT-ejTca-naiyfXzGg/exec';
+
+        async function loadPortfolio() {
+
+            const container =
+                document.getElementById('portfolioContainer');
+
+            try {
+
+                container.innerHTML = `
+                    <div class="col-span-full text-center">
+                        Loading portfolio...
+                    </div>
+                `;
+
+                const response = await fetch(API_URL);
+
+                const text = await response.text();
+
+                console.log("RAW RESPONSE:", text);
+
+                const projects = JSON.parse(text);
+
+                if (!projects.length) {
+
+                    container.innerHTML = `
+                        <div class="col-span-full text-center text-gray-500">
+                            Belum ada project
+                        </div>
+                    `;
+
+                    return;
+                }
+
+                container.innerHTML = projects.map(project => `
+
+                    <div class="bg-white rounded-3xl overflow-hidden shadow hover:shadow-xl transition">
+
+                        <img
+                            src="${project.images?.[0] || 'https://picsum.photos/600/400'}"
+                            alt="${project.title}"
+                            class="w-full h-56 object-cover">
+
+                        <div class="p-6">
+
+                            <span class="text-yellow-500 text-sm font-medium">
+                                ${project.category}
+                            </span>
+
+                            <h3 class="text-xl font-bold text-gray-800 mt-2">
+                                ${project.title}
+                            </h3>
+
+                            <p class="text-gray-500 text-sm mt-3">
+                                ${project.description}
+                            </p>
+
+                            <div class="mt-4 flex flex-wrap gap-2">
+
+                                ${(project.tech || '')
+                        .split(',')
+                        .map(t => `
+                                        <span class="tag">
+                                            ${t.trim()}
+                                        </span>
+                                    `)
+                        .join('')
+                    }
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                `).join('');
+
+            } catch (err) {
+
+                console.error(err);
+
+                container.innerHTML = `
+                    <div class="col-span-full text-center text-red-500">
+                        Error:
+                        <br>
+                        ${err.message}
+                    </div>
+                `;
+            }
+        }
+
+        loadPortfolio();
     </script>
-
-
 
 </body>
 
